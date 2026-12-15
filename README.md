@@ -4,8 +4,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ### 🚀 About Me
-
-🎯 &nbsp;On a mission to become a Penetration Tester  
+  
 🔐 &nbsp;CompTIA Security+ certified  
 🛠️ &nbsp;Former Field Systems Tech / IT Lead: deployed and maintained Linux payment devices for LA Metro  
 💻 &nbsp;Freelance IT support for small businesses, medical offices and schools  
