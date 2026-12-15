@@ -7,7 +7,7 @@
   
 🔐 &nbsp;CompTIA Security+ certified  
 🛠️ &nbsp;Former Field Systems Tech / IT Lead: deployed and maintained Linux payment devices for LA Metro  
-💻 &nbsp;Freelance IT support for small businesses, medical offices and schools  
+💻 &nbsp;IT support for small businesses, medical offices and schools  
 🟩 &nbsp;Hack The Box Apprentice  
 
 <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="30"> **Skills**
