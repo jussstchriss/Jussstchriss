@@ -11,7 +11,7 @@
 
 <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="30"> **Skills**
 
-[![My Skills](https://skillicons.dev/icons?i=linux,kali,py,bash,windows,raspberrypi,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=linux,kali,py,windows,raspberrypi,vscode)](https://skillicons.dev)
 
 ### Development Environments:
 ![Kali](https://img.shields.io/badge/Kali_Linux-b30000.svg?style=for-the-badge&logo=kalilinux&logoColor=white)
